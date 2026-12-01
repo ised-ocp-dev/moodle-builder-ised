@@ -590,7 +590,7 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/ised-isde-canada/moodle-theme_gcweb",
-                "reference": "v39.20220815"
+                "reference": "v39.2026113000"
             },
             "type": "library"
         },
