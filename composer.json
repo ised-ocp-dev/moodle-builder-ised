@@ -92,18 +92,6 @@
     {
       "type": "package",
       "package": {
-        "name": "ised-ocp-dev/moodle-custom-reports",
-        "version": "1.0",
-        "source": {
-          "url": "https://github.com/ised-ocp-dev/Moodle-Custom-Reports.git",
-          "type": "git",
-          "reference": "v39.20230126.2"
-        }
-      }
-    },
-    {
-      "type": "package",
-      "package": {
         "name": "ised-isde/moodle-filter_filtercodes",
         "version": "1.0",
         "source": {
@@ -305,9 +293,6 @@
       ],
       "./dist/local/globalwidgets": [
         "ised-ocp-dev/moodle-global-widgets-local"
-      ],
-      "./dist/local/customreports": [
-        "ised-ocp-dev/moodle-custom-reports"
       ],
       "./dist/blocks/globalwidgets": [
         "ised-ocp-dev/moodle-global-widgets-block"
