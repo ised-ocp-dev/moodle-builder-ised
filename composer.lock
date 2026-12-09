@@ -635,26 +635,6 @@
             "type": "library"
         },
         {
-            "name": "ised-ocp-dev/moodle-global-widgets-block",
-            "version": "1.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/ised-ocp-dev/Moodle-Global-Widgets-Block.git",
-                "reference": "v39.20220530"
-            },
-            "type": "library"
-        },
-        {
-            "name": "ised-ocp-dev/moodle-global-widgets-local",
-            "version": "1.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/ised-ocp-dev/Moodle-Global-Widgets-Local",
-                "reference": "v39.20221206"
-            },
-            "type": "library"
-        },
-        {
             "name": "ised-ocp-dev/moodle-report-service-local",
             "version": "1.0",
             "source": {
